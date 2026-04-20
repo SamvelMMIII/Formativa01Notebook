@@ -1,0 +1,107 @@
+/* Reseteo básico y configuración global */
+* { box-sizing: border-box; }
+body { font-family: sans-serif; margin: 0; }
+
+/* 1. Header */
+.main-header {
+    background-color: #465B75; /* Color de fondo especificado */
+    max-width: 150rem; /* Tamaño contenedor 1500px o 150rem */
+    margin: 0 auto;    /* Centrado del contenedor */
+    padding: 2rem;
+    color: #ffffff;
+}
+
+.header-top {
+    display: flex;
+    justify-content: space-between; /* Empuja el logo a la izquierda y el menú a la derecha */
+    align-items: center;
+}
+
+.main-header nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 20px;
+    transition: color 0.3s;
+}
+
+/* Hover en menú con color #808080 */
+.main-header nav a:hover {
+    color: #808080; 
+}
+
+.main-header h1 {
+    margin-top: 2rem; /* Espacio entre el menú y el título abajo */
+    font-size: 2rem;
+}
+
+/* 2. Sección Principal */
+.main-container {
+    background-color: #DEE9F7; /* Color de fondo especificado */
+    display: flex;
+    padding: 20px;
+    gap: 20px;
+}
+
+.sidebar, .catalog {
+    background-color: #ffffff; /* Color contenedores */
+    border: 1px solid #6A6F75; /* Color borde contenedores */
+    padding: 20px;
+}
+
+.sidebar { width: 250px; }
+.catalog { flex-grow: 1; }
+
+/* Esto hace que todos los campos del buscador ocupen el ancho completo de la barra */
+.sidebar input[type="text"],
+.sidebar select {
+    width: 100%;           /* Ocupa todo el espacio de la barra */
+    padding: 10px;         /* Espacio interno para que se vea más grande */
+    margin-bottom: 15px;   /* Espacio entre cada campo */
+    border: 1px solid #6A6F75; /* Borde igual al del contenedor */
+    box-sizing: border-box; /* Importante: evita que el padding se salga del borde */
+}
+
+/* Mejora el título de cada sección en el sidebar */
+.sidebar legend {
+    font-weight: bold;
+    margin-bottom: 5px;
+    display: block;
+}
+
+/* Grid para los 5 notebooks */
+.notebook-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 columnas para que quepan los 5 */
+    gap: 20px;
+}
+
+/* Precio: Color #ff6347, tamaño 3rem, negrita */
+.price {
+    color: #ff6347;
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+/* Enlaces */
+a { color: #000000; }
+
+/* 4. Footer */
+.main-footer {
+    background-color: #333333;
+    color: #ffffff;
+    padding: 2rem;
+    display: flex;
+    justify-content: space-around;
+}
+
+.footer-col a { color: #ffffff; text-decoration: none; }
+
+/* Pseudoelemento para la línea del Footer */
+.footer-title::after {
+    content: '';
+    display: block;
+    width: 33.3rem;
+    height: .2rem;
+    background-color: #ffffff;
+    margin-top: 1rem;
+}
